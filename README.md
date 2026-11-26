@@ -52,9 +52,11 @@ quem tem `listas-materiais.read`).
 `shared/pdf/` — Chromium headless (`puppeteer-core`), um PDF por seção gerada, faixa lateral
 desenhada com `pdf-lib` e montagem com as páginas fixas na ordem da aba "Capas e ordem".
 
-- **Vercel / Linux**: `@sparticuz/chromium-min` baixa o pack do Chromium na primeira execução de
-  cada instância fria (~60 MB, do GitHub Releases) para `/tmp`. Para usar outra origem (ex: bucket
-  próprio), defina `LISTAS_MATERIAIS_CHROMIUM_PACK_URL`. Recomendado: função com ≥ 1 GB de memória.
+- **Linux (Vercel, Coolify, Docker)**: `@sparticuz/chromium` traz o Chromium dentro do pacote npm (~70 MB,
+  instalado com o plugin; nada é baixado em execução) e o descompacta em `/tmp` na primeira chamada — o mesmo
+  Chromium do plugin Calendários. As bibliotecas do sistema (libnss3, libnspr4, libexpat) vão no mesmo pacote;
+  `shared/pdf/browser.ts` as ativa fora da AWS. Se `/tmp/chromium` já existir de uma versão antiga sem elas,
+  reinicie o container. Recomendado: função com ≥ 1 GB de memória.
 - **Dev local (Windows/macOS)**: usa o Chrome ou Edge instalado; `LISTAS_MATERIAIS_CHROME_PATH`
   força um binário.
 - O HTML vai pro navegador sem acesso à rede (fonte e imagens embutidas; texto escapado — só `<b>`,
