@@ -1,6 +1,9 @@
 {
-  "name": "@venore/plugin-listas-materiais",
-  "version": "0.5.1",
+  "name": "@venore/plugin-fem-listas-materiais",
+  "version": "0.6.0",
+  "venore": {
+    "key": "listas-materiais"
+  },
   "description": "Listas de materiais escolares por segmento: edição pela coordenação, aprovação pela direção e PDF final com capas (plugin do Venore Docks).",
   "private": true,
   "type": "module",

@@ -1,7 +1,7 @@
-# @venore/plugin-listas-materiais — instruções para o Claude
+# @venore/plugin-fem-listas-materiais — instruções para o Claude
 
 Plugin do [Venore Docks](https://github.com/venore-docks/venore-docks), instalado no core como dependência git
-(`@venore/plugin-listas-materiais`). Este repo não roda sozinho: build, lint, typecheck e testes rodam **a partir do core**.
+(`@venore/plugin-fem-listas-materiais`). Este repo não roda sozinho: build, lint, typecheck e testes rodam **a partir do core**.
 Visão geral, perfis e fluxo: `README.md`.
 
 ## Regras de arquitetura
@@ -31,7 +31,7 @@ As regras são as do core — não copie para cá, leia lá quando a tarefa toca
 
 ```bash
 cd ../venore-docks
-npm pkg set "dependencies.@venore/plugin-listas-materiais=file:../venore-plugin-listas-materiais"   # não commitar
+npm pkg set "dependencies.@venore/plugin-fem-listas-materiais=file:../venore-plugin-fem-listas-materiais"   # não commitar
 npm install --no-audit --no-fund --loglevel=error
 npm run gen:registries:strict && npm run typecheck
 npm run test:plugins -- --reporter=dot

@@ -1,4 +1,4 @@
-# @venore/plugin-listas-materiais
+# @venore/plugin-fem-listas-materiais
 
 Listas de materiais escolares do Colégio Erasto Gaertner no Venore Docks. Substitui as planilhas do
 Drive ("Listas de Materiais") e o notebook do Colab que gerava os PDFs.
@@ -41,7 +41,7 @@ quem tem `listas-materiais.read`).
 
 ## Instalação numa instância
 
-1. Core: dependência `@venore/plugin-listas-materiais` no `package.json` e `listas-materiais` em
+1. Core: dependência `@venore/plugin-fem-listas-materiais` no `package.json` e `listas-materiais` em
    `instances/<instância>.json`; deploy.
 2. `/admin/plugins` → **Instalar**, marcando **Popular com dados de exemplo** (seed "Listas de
    2026": os cinco segmentos, livros com capa e páginas fixas, importados do Drive).
